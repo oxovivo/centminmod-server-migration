@@ -1,1 +1,1 @@
-# centminmod-server-migration
+# CentminMod Server Migration Scripts
